@@ -1,0 +1,15 @@
+[project]
+name = "frugal-cluster-mcp"
+version = "0.1.0"
+description = "A Frugal Cluster MCP server"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp",
+    "kubernetes",
+    "prometheus-api-client",
+    "pydantic"
+]
+
+[project.scripts]
+frugal-cluster-mcp = "src.server:main"

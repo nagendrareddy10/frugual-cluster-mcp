@@ -1,0 +1,4 @@
+mcp[cli]
+kubernetes
+prometheus-api-client
+pydantic

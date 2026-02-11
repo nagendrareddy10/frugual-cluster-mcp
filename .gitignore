@@ -1,0 +1,21 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Kubernetes
+kubeconfig
+*.kubeconfig
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
